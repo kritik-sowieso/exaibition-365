@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+*.safetensors
+*.pt
+*.pth
+*.zip
+*.jsonl
+*.hwpx
+*.ipynb
+data/
+checkpoints/
