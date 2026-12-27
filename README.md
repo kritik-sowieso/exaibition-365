@@ -2,11 +2,15 @@
 
 AIFFEL 365 챌린지　·　Team Timmy　·　연구 트랙
 
+[**전시기획실 공개 시연 보기**](https://exaibition.gttimatti.com/)
+
+「한양에 쌀이 닿기까지」는 서울역사박물관과 국립중앙박물관의 전시를 ‘한강 수운’이라는 주제로 연결합니다. 같은 페이지에서 아래의 동네 산책 사례를 다룬 53초 영상도 볼 수 있습니다.
+
 **같은 길을 걷는 나와 길 건너에서 촬영하는 사람은 각각 무엇을 볼까요?**
 
 학예사가 두 전시를 골랐습니다. 하나는 관람객의 위치에 따라 장면이 바뀌는 VR 작품을 소개합니다. 다른 하나는 어린이와 청소년이 찍은 동네 영상을 보여 줍니다. 두 전시의 공통점을 찾는 데서 한 걸음 더 나아가, 관람객이 자기 동네에서 직접 해 볼 수 있는 활동으로 연결하려 했습니다.
 
-[53초 시연](demo/exaibition-demo.mp4) · [영상 바로 내려받기](https://raw.githubusercontent.com/kritik-sowieso/exaibition-365/main/demo/exaibition-demo.mp4) · [실험 조건과 한계](METHOD.md) · [공개 집계](results/) · [집계 코드](reproduce.py)
+[53초 제품 시연](https://exaibition.gttimatti.com/) · [영상 바로 내려받기](https://raw.githubusercontent.com/kritik-sowieso/exaibition-365/main/demo/exaibition-demo.mp4) · [실험 조건과 한계](METHOD.md) · [공개 집계](results/) · [집계 코드](reproduce.py)
 
 | 영상 구간 | 제품에서 확인할 수 있는 작업 |
 | --- | --- |
